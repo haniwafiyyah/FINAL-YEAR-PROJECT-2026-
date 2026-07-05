@@ -1,0 +1,154 @@
+/* register.css */
+
+/* Tetapan asas untuk body supaya kotak berada di tengah */
+/* Pastikan body tiada background warna hitam solid yang menutupi gambar */
+body.register-page {
+    margin: 0;
+    padding: 0;
+    /* Letak gambar latar belakang di sini */
+    background-image: url('../assets/trh.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Teknik Blur: Kita kaburkan background image */
+.bg-blur {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: inherit; /* Mengambil gambar yang sama dari body */
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px); /* Ini dia kuasa "kabur" tu! */
+    z-index: -1;
+}
+
+/* Overlay gelap supaya nampak profesional */
+.bg-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Gelap sedikit */
+    z-index: 0;
+}
+
+/* Pastikan register-box berada di atas overlay */
+.register-box {
+    position: relative;
+    z-index: 1;
+    /* ... (gaya kotak anda yang lain) ... */
+}
+
+/* Gaya kotak (sama tema dengan login) */
+.register-box {
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 8px;
+    border: 1px solid #c5a059; /* Warna Emas */
+    width: 350px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.register-box h2 {
+    color: #c5a059;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.register-box input, 
+.register-box select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #2a2a2a;
+    border: 1px solid #444;
+    color: #fff;
+    box-sizing: border-box; /* Penting supaya padding tak merosakkan lebar */
+}
+
+.btn-register {
+    background: #c5a059;
+    color: #1a1a1a;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn-register:hover {
+    background: #b08d48;
+}
+
+.back-link {
+    display: block;
+    margin-top: 20px;
+    color: #c5a059;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+/* register.css */
+body.register-page {
+    margin: 0;
+    padding: 0;
+    background-color: #0f0f0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.register-box {
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 8px;
+    border: 1px solid #c5a059;
+    width: 350px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.register-box input, 
+.register-box select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #2a2a2a;
+    border: 1px solid #444;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+.btn-register {
+    background: #c5a059;
+    color: #1a1a1a;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.back-link {
+    display: block;
+    margin-top: 20px;
+    color: #c5a059;
+    text-decoration: none;
+}
+

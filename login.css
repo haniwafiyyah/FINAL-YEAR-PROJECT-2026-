@@ -1,0 +1,157 @@
+/* public/css/login.css */
+body, html {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.bg-image {
+    background-image: url('../assets/hotel.jpg'); /* Pastikan path gambar betul */
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    width: 100%;
+    z-index: 1;
+}
+
+.bg-overlay {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    z-index: 2;
+}
+
+.login-content {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.login-box {
+    background: rgba(26, 26, 26, 0.95);
+    padding: 50px;
+    border: 1px solid #c5a059;
+    border-radius: 15px;
+    text-align: center;
+    width: 400px;
+    box-shadow: 0px 15px 35px rgba(0,0,0,0.7);
+}
+
+.role-select, .form-input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.role-select {
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+}
+
+.role-select option {
+    background: #1a1a1a;
+    color: white;
+}
+
+.role-select:focus {
+    outline: none;
+    border-color: #c5a059;
+}
+
+.btn-gold {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    letter-spacing: 2px;
+    background: #c5a059;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.gold-text { color: #c5a059; }
+
+.form-input,
+.role-select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    margin-bottom: 15px;
+    border: 1px solid #444;
+    background: #111;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* button same width as input */
+.full-width {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* optional hover */
+.full-width:hover {
+    opacity: 0.9;
+}
+
+/* wrapper for search + reset */
+.search-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* search input container */
+.search-input-wrapper {
+    position: relative;
+    flex: 1;
+}
+
+/* search icon inside input */
+.search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 14px;
+    color: #888;
+}
+
+/* search input */
+.search-input {
+    width: 100%;
+    padding: 12px 12px 12px 38px;
+    background: #1a1a1a;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+/* focus effect */
+.search-input:focus {
+    outline: none;
+    border-color: #c5a059;
+}

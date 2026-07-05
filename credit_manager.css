@@ -1,0 +1,21 @@
+/* style.css */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #1a1a1a; color: #fff; display: flex; flex-direction: column; min-height: 100vh; }
+.wrapper { display: flex; flex: 1; margin-bottom: 50px; }
+
+/* Sidebar & Content styles (seperti yang anda berikan sebelum ini) */
+.sidebar { width: 320px; background: linear-gradient(180deg, #111 0%, #1a1a1a 100%); border-left: 5px solid #c5a059; padding: 35px 20px; }
+.main-content { flex: 1; padding: 40px; background-color: #222; }
+.hidden { display: none !important; }
+
+/* Table styling */
+table { width: 100%; border-collapse: separate; border-spacing: 0; margin-bottom: 40px; background: #1a1a1a; border: 1px solid #333; border-radius: 8px; overflow: hidden; }
+thead th { color: #c5a059; background-color: #111; padding: 20px 15px; font-size: 11px; text-transform: uppercase; }
+tbody td { padding: 20px 15px; border-bottom: 1px solid #222; color: #ddd; }
+
+/* Badge Status */
+.status-paid { background: rgba(46, 204, 113, 0.2); color: #2ecc71; padding: 4px 8px; border-radius: 4px; font-size: 10px; }
+.status-pending { background: rgba(231, 76, 60, 0.2); color: #ff4500; padding: 4px 8px; border-radius: 4px; font-size: 10px; }
+
+.footer-bar { background-color: #050505; border-top: 1px solid #c5a059; color: #888; text-align: center; padding: 15px; font-size: 11px; position: fixed; bottom: 0; width: 100%; }
+.role-badge { background-color: rgba(197, 160, 89, 0.1); border: 1px solid #c5a059; color: #c5a059; padding: 8px 12px; border-radius: 4px; font-size: 11px; font-weight: bold; letter-spacing: 1px; width: 100%; text-align: center; margin-bottom: 35px; text-transform: uppercase; }
